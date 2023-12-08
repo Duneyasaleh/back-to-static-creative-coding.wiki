@@ -1,7 +1,5 @@
-Natuurlijk, hier is een aangepaste versie:
+Afgelopen woensdag hadden we een belangrijke deeltaak review. De docenten hadden de klas in vier groepen verdeeld, waardoor we de kans kregen om ons werk aan elkaar te tonen en waardevolle feedback te ontvangen en te geven. Hoewel ik zelf niet veel concreets had om te laten zien, nam ik actief deel aan de review sessie. 
 
-Binnen de FDND Concept Roulette werd ik toegewezen aan het thema "Sexy abstract gradient card flip". Aanvankelijk had ik niet veel ideeën, maar dankzij de hulp van mijn teamgenoten - we werden door docenten in groepjes verdeeld om van elkaar te leren - kreeg ik inspiratie en kon ik uiteindelijk een idee uitwerken.
+Tijdens deze sessie, waarin we ons thema bespraken, ontstond er een waardevol idee. Het was geweldig om dit idee met mijn groep te bespreken en te merken dat ze er enthousiast over waren. Het gaf me de mogelijkheid om mijn aanpak te bespreken en te verfijnen. Dit werd mogelijk gemaakt door de interactieve aard van de review, waarin we elkaars inzichten deelden en nieuwe perspectieven ontdekten.
 
-Ik dook enthousiast in het onderzoek naar verschillende voorbeelden die bij het thema pasten en deelde deze bevindingen actief binnen mijn groepje. Door samen te werken en ideeën uit te wisselen, kreeg ik nieuwe inzichten en kon ik mijn eigen concept ontwikkelen.
-
-Dit proces toont mijn bereidheid om te leren van anderen en bij te dragen aan een gezamenlijk creatief proces, zelfs als mijn initiële ideeën beperkt waren.
+Deze ervaring heeft me geholpen om mijn thema op een andere manier te benaderen en heeft me geïnspireerd om mijn werk verder te ontwikkelen. Het was een waardevolle en leerzame dag."

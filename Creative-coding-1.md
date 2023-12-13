@@ -1,3 +1,9 @@
+## Thema 
+
+
+
+
+## Review 06‐12
 Afgelopen woensdag hadden we een belangrijke deeltaak review. De docenten hadden de klas in vier groepen verdeeld, waardoor we de kans kregen om ons werk aan elkaar te tonen en waardevolle feedback te ontvangen en te geven. Hoewel ik zelf niet veel concreets had om te laten zien, nam ik actief deel aan de review sessie. 
 
 Tijdens deze sessie, waarin we ons thema bespraken, ontstond er een waardevol idee. Het was geweldig om dit idee met mijn groep te bespreken en te merken dat ze er enthousiast over waren. Het gaf me de mogelijkheid om mijn aanpak te bespreken en te verfijnen. Dit werd mogelijk gemaakt door de interactieve aard van de review, waarin we elkaars inzichten deelden en nieuwe perspectieven ontdekten.

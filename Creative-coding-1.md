@@ -13,7 +13,7 @@ Deze ervaring heeft me geholpen om mijn thema op een andere manier te benaderen 
 
 https://www.figma.com/file/6yrSezlWvfF7c6K4WOMBLm/back-to-static-creative-coding?type=design&node-id=0%3A1&mode=design&t=UnGuip4Sil9U5YBf-1
 
-##schets
+## schets
 ![image](https://github.com/Duneyasaleh/back-to-static-creative-coding/assets/54691201/12cae922-701d-4716-9768-3da80fdc26b2)
  
 
